@@ -1,0 +1,50 @@
+display_information:
+  name: Kudoz
+  description: Virtual currency for team recognition
+  background_color: "#1A0F05"
+features:
+  bot_user:
+    display_name: Kudoz
+    always_online: true
+  slash_commands:
+    - command: /give
+      url: ""
+      description: Give kudoz to a teammate
+      usage_hint: "[1-6] @user description"
+      should_escape: false
+    - command: /late
+      url: ""
+      description: Report someone as late
+      usage_hint: "[1-60] @user meeting_name"
+      should_escape: false
+    - command: /qa
+      url: ""
+      description: Start a QA session with multiplier
+      usage_hint: "start [2-5] description"
+      should_escape: false
+    - command: /bank
+      url: ""
+      description: Check your kudoz balance
+      should_escape: false
+    - command: /invite-kudoz
+      url: ""
+      description: Add a new team member to Kudoz
+      usage_hint: "@user birthday:YYYY-MM-DD started:YYYY-MM-DD country:US"
+      should_escape: false
+oauth_config:
+  scopes:
+    bot:
+      - chat:write
+      - commands
+      - users:read
+      - users:read.email
+      - team:read
+settings:
+  event_subscriptions:
+    bot_events:
+      - team_join
+  interactivity:
+    is_enabled: false
+  org_deploy_enabled: false
+  socket_mode_enabled: true
+  token_rotation_enabled: false

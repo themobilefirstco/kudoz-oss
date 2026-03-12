@@ -1,0 +1,10 @@
+{
+  "name": "kudoz",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter @kudoz/web dev",
+    "dev:bot": "pnpm --filter @kudoz/bot dev",
+    "build:web": "pnpm --filter @kudoz/web build",
+    "build": "pnpm --filter @kudoz/web build"
+  }
+}

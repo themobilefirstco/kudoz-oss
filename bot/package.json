@@ -1,0 +1,24 @@
+{
+  "name": "@kudoz/bot",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "tsx --env-file=../.env.local src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@kudoz/shared": "workspace:*",
+    "@slack/bolt": "^4.2.0",
+    "@slack/types": "^2.20.0",
+    "@slack/web-api": "^7.14.1",
+    "@supabase/supabase-js": "^2.96.0",
+    "node-cron": "^3.0.3",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.4",
+    "typescript": "^5"
+  }
+}
